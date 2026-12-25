@@ -437,6 +437,23 @@ table.chart .buy .btn{padding:10px 14px;font-size:.7rem}
 .doc strong{color:var(--fg)}
 .updated{color:var(--dim);font-size:.85rem;margin:10px 0 0}
 
+/* apps + Juno */
+.doc ul{color:#c3c7d1;margin:0 0 12px;padding-left:20px}
+.doc li{margin:0 0 6px}
+.app{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.app .cta-row{margin-top:auto}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.shots figure{margin:0}
+.shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.shots figcaption{font-size:.82rem;color:var(--dim);margin-top:8px}
+@media (max-width:620px){.shots{grid-template-columns:1fr;max-width:340px;margin:0 auto}}
+h2.sub{font-size:clamp(1.8rem,4vw,2.6rem);text-transform:uppercase;margin-bottom:22px}
+.chars{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.chars>div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}
+.chars h3{font-size:1.25rem;text-transform:uppercase}
+.chars small{display:block;font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red2);margin:5px 0 8px}
+.chars p{margin:0;color:var(--dim);font-size:.92rem}
+
 /* 404 */
 .four{padding:130px 0 140px;text-align:center}
 .four .big{font-size:clamp(7rem,26vw,16rem);font-weight:700;line-height:.8;margin:0 0 20px;color:transparent;-webkit-text-stroke:2px var(--red)}
